@@ -1,7 +1,7 @@
 import axios, { InternalAxiosRequestConfig } from "axios";
 
 const axiosInstance = axios.create({
-  baseURL: "https://job-portal1-s824.onrender.com",
+  baseURL: "https://job-portal-frontend.onrender.com",
 });
 
 axiosInstance.interceptors.request.use(
